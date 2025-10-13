@@ -1,6 +1,5 @@
 xfsprogs
 qemu-block-extra
-catatonit
-podman
+docker.io
 jq
 ceph-common

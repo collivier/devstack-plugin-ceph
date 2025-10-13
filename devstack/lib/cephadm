@@ -321,7 +321,7 @@ function cephfs_config {
 function _get_ceph_version {
     local ceph_version_str
 
-    ceph_version_str=$(sudo podman run --rm --entrypoint ceph $CONTAINER_IMAGE \
+    ceph_version_str=$(sudo docker run --rm --entrypoint ceph $CONTAINER_IMAGE \
         --version | awk '{ print $3 }')
 
     echo $ceph_version_str
